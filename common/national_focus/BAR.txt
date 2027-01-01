@@ -4549,9 +4549,8 @@ focus_tree = {
 						has_completed_focus = BAR_friend_homecoming
 					}
 					set_cosmetic_tag = BAR_WIT_magocracy_rivfed
-				}
-				else = {
-					set_cosmetic_tag = BAR_rivfed
+				} else = {
+					RIV_set_cosmetic_tag = yes
 				}
 				mark_focus_tree_layout_dirty = yes
 				complete_national_focus = RIV_dreams_of_a_federation

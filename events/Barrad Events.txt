@@ -3817,6 +3817,7 @@ country_event = {
 		set_cosmetic_tag = BAR_free_state
 		hidden_effect = {
 			bar_kill_ambrosius = yes
+			set_country_flag = BAR_gasienica_hidden
 			hidden_effect = {
 				change_all_province_names = yes
 				if = {
@@ -3955,7 +3956,7 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = barrad_asinti.13.a
-		set_country_flag = BAR_gasienica_hidden
+		clr_country_flag = BAR_gasienica_hidden
 	}
 }
 
